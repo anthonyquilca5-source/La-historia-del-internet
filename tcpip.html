@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TCP/IP</title>
+  <meta name="description" content="TCP/IP, los protocolos que crearon la red de redes: qué son, cómo funcionan y por qué son la base del Internet moderno." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="header">
+    <nav class="nav">
+      <a href="index.html" class="logo">
+       <span class="logo-icono">🏠</span>
+       Página principal
+      </a>
+      <input type="checkbox" id="menu-toggle" class="menu-checkbox" />
+      <label for="menu-toggle" class="menu-toggle">☰</label>
+      <ul class="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="origen.html">Origen</a></li>
+        <li><a href="arpanet.html">ARPANET</a></li>
+        <li><a href="tcpip.html" class="activo">TCP/IP</a></li>
+        <li><a href="web.html">World Wide Web</a></li>
+        <li><a href="expansion.html">Expansión</a></li>
+        <li><a href="actualidad.html">Actualidad</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <section class="hero hero-interior">
+    <div class="hero-contenido">
+      <span class="etiqueta">CAPÍTULO 3</span>
+      <h1>TCP/IP: el <span>idioma universal</span></h1>
+      <p>Los protocolos que unificaron redes incompatibles y dieron origen a la verdadera red de redes.</p>
+    </div>
+  </section>
+
+  <section class="seccion">
+    <div class="contenedor">
+      <div class="articulo">
+
+        <h2>¿Qué son los protocolos?</h2>
+        <p>Un <strong>protocolo de red</strong> es un conjunto de reglas que dos computadoras deben seguir para intercambiar información de forma comprensible. Igual que dos personas necesitan hablar el mismo idioma para entenderse, dos máquinas conectadas a una red deben usar el mismo protocolo.</p>
+        <p>Los protocolos definen cómo se formatean los datos, cómo se direccionan, cómo se detectan errores y cómo se recuperan paquetes perdidos.</p>
+
+        <h2>Problemas antes de TCP/IP</h2>
+        <p>A finales de los años 70 existían varias redes incompatibles: ARPANET, redes satelitales, redes de radio paquetes, redes universitarias. Cada una tenía su propio protocolo, su propia forma de direccionamiento y sus propias limitaciones.</p>
+        <p>Comunicar dos redes distintas era prácticamente imposible. Hacía falta un <strong>"idioma universal"</strong> que pudiera funcionar sobre cualquier tipo de infraestructura, sin importar el fabricante ni la tecnología subyacente.</p>
+
+        <div class="destacado">
+          <h4>🌐 La gran idea</h4>
+          <p>Una "red de redes" en la que cada red conservara su tecnología interna, pero todas pudieran intercambiar datos mediante un protocolo común.</p>
+        </div>
+
+        <h2>Desarrollo de TCP/IP</h2>
+        <p>En 1974, los investigadores <strong>Vinton Cerf</strong> y <strong>Robert Kahn</strong> publicaron un artículo histórico describiendo un nuevo protocolo: <strong>TCP</strong> (Transmission Control Protocol). Poco después se separó la parte de direccionamiento en un protocolo distinto, <strong>IP</strong> (Internet Protocol), dando origen al conjunto que conocemos como <strong>TCP/IP</strong>.</p>
+        <p>El <strong>1 de enero de 1983</strong>, ARPANET migró oficialmente a TCP/IP. Aquella fecha es considerada por muchos como el verdadero nacimiento de Internet.</p>
+
+        <h2>Cómo funciona</h2>
+        <p>TCP/IP es en realidad una <strong>familia de protocolos</strong> organizada en capas. Sus dos componentes principales hacen tareas distintas y complementarias:</p>
+        <ul>
+          <li><strong>IP (Internet Protocol):</strong> se encarga del direccionamiento. Asigna a cada dispositivo una dirección única (la <em>dirección IP</em>) y enruta los paquetes hasta su destino.</li>
+          <li><strong>TCP (Transmission Control Protocol):</strong> se ocupa del transporte fiable. Divide los datos en paquetes, verifica que lleguen completos, los reordena y solicita el reenvío de los que se pierdan.</li>
+        </ul>
+        <p>Juntos hacen posible que cualquier dispositivo conectado al mundo pueda enviar y recibir información de forma confiable.</p>
+
+        <h2>Importancia para el Internet moderno</h2>
+        <p>TCP/IP es la columna vertebral de Internet. Su importancia radica en tres virtudes:</p>
+        <ol>
+          <li><strong>Universalidad:</strong> funciona sobre cualquier medio físico (cable, fibra, Wi-Fi, satélite, 5G).</li>
+          <li><strong>Escalabilidad:</strong> puede crecer desde cuatro nodos hasta miles de millones sin colapsar.</li>
+          <li><strong>Apertura:</strong> es un estándar abierto, no propietario, lo que permitió su adopción global.</li>
+        </ol>
+        <p>Cualquier acción que realices online —enviar un mensaje, ver un video, abrir una página— viaja en paquetes TCP/IP.</p>
+
+        <h2>Ejemplos prácticos</h2>
+        <p>Cuando abres una página web ocurre, en milisegundos, lo siguiente:</p>
+        <ol>
+          <li>Tu navegador pide la página a un servidor mediante el protocolo <strong>HTTP</strong>.</li>
+          <li><strong>TCP</strong> divide la petición en paquetes y se asegura de que lleguen completos.</li>
+          <li><strong>IP</strong> los enruta a través de decenas de routers hasta el servidor correcto.</li>
+          <li>El servidor responde con la página, también dividida en paquetes.</li>
+          <li>TCP los reensambla en orden y tu navegador muestra el sitio.</li>
+        </ol>
+
+        <div class="dato-curioso">
+          <h4>💡 Direcciones IP</h4>
+          <p>Cada dispositivo conectado a Internet tiene una dirección IP única. El sistema actual (IPv4) permite unos 4.300 millones, una cifra ya insuficiente. Por eso se desarrolló IPv6, capaz de generar 340 sextillones de direcciones.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion seccion-clara">
+    <div class="contenedor" style="display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap;">
+      <a href="arpanet.html" class="btn btn-azul">← ARPANET</a>
+      <a href="web.html" class="btn btn-azul">World Wide Web →</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="color:white; margin-bottom:1rem;">
+          <span class="logo-icono">🌐</span> Internet
+      </div> 
+      <p>El internet es muy importante a nivel mundial debido a sus magnificas funciones que otorgar</p> 
+      <div>
+        <h4>Explorar</h4>
+        <ul>
+          <li><a href="origen.html">Origen</a></li>
+          <li><a href="arpanet.html">ARPANET</a></li>
+          <li><a href="tcpip.html">TCP/IP</a></li>
+          <li><a href="web.html">World Wide Web</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Más temas</h4>
+        <ul>
+          <li><a href="expansion.html">Expansión global</a></li>
+          <li><a href="actualidad.html">Internet hoy</a></li>
+          <li><a href="index.html#timeline">Línea del tiempo</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

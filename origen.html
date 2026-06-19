@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Origen de Internet</title>
+  <meta name="description" content="Cómo nació Internet en plena Guerra Fría: ARPA, conmutación de paquetes y las primeras investigaciones que cambiaron el mundo." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="header">
+    <nav class="nav">
+      <a href="index.html" class="logo">
+       <span class="logo-icono">🏠</span>
+       Página principal
+      </a>
+      <input type="checkbox" id="menu-toggle" class="menu-checkbox" />
+      <label for="menu-toggle" class="menu-toggle">☰</label>
+      <ul class="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="origen.html" class="activo">Origen</a></li>
+        <li><a href="arpanet.html">ARPANET</a></li>
+        <li><a href="tcpip.html">TCP/IP</a></li>
+        <li><a href="web.html">World Wide Web</a></li>
+        <li><a href="expansion.html">Expansión</a></li>
+        <li><a href="actualidad.html">Actualidad</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <section class="hero hero-interior">
+    <div class="hero-contenido">
+      <span class="etiqueta">CAPÍTULO 1</span>
+      <h1>El origen de <span>Internet</span></h1>
+      <p>Una idea nacida en plena Guerra Fría que cambiaría para siempre la forma en que la humanidad comparte información.</p>
+    </div>
+  </section>
+
+  <section class="seccion">
+    <div class="contenedor">
+      <div class="articulo">
+
+        <h2>Contexto histórico: el mundo de la Guerra Fría</h2>
+        <p>La historia de Internet comienza en plena <strong>Guerra Fría</strong> (1947–1991), un periodo de profunda tensión geopolítica entre Estados Unidos y la Unión Soviética. En 1957, la URSS sorprendió al mundo lanzando el <strong>Sputnik</strong>, el primer satélite artificial. El golpe tecnológico fue tan fuerte que EE.UU. respondió creando, en 1958, la agencia <strong>ARPA</strong> (Advanced Research Projects Agency) bajo el Departamento de Defensa.</p>
+        <p>El objetivo era claro: recuperar la ventaja científica y desarrollar tecnologías capaces de garantizar la seguridad nacional ante cualquier escenario, incluido un eventual ataque nuclear.</p>
+
+        <div class="destacado">
+          <h4>🛰 El detonante</h4>
+          <p>El lanzamiento del Sputnik en 1957 demostró que EE.UU. había perdido temporalmente la carrera espacial. La respuesta sería invertir masivamente en investigación científica y tecnológica.</p>
+        </div>
+
+        <h2>La necesidad de conectar computadoras</h2>
+        <p>En los años 60, las computadoras eran máquinas enormes, costosas y aisladas. Cada centro de investigación tenía su propio sistema, incompatible con los demás. Compartir información implicaba grabar cintas magnéticas y enviarlas físicamente por correo, un proceso lento y propenso a errores.</p>
+        <p>Surgió entonces una idea revolucionaria: <strong>conectar las computadoras entre sí</strong> para compartir recursos, datos y capacidad de cálculo. Pero existía un problema mayor: ¿cómo construir una red que siguiera funcionando incluso si parte de ella era destruida en un ataque?</p>
+
+        <h2>Las primeras investigaciones</h2>
+        <p>Investigadores como <strong>Paul Baran</strong> (en RAND Corporation) y <strong>Donald Davies</strong> (en el Reino Unido) propusieron, de forma independiente, una solución radical: en lugar de enviar información por un único canal continuo (como el teléfono), había que dividirla en pequeños fragmentos que viajaran por rutas diversas y se reensamblaran al llegar.</p>
+        <p>Por su parte, <strong>J.C.R. Licklider</strong>, primer director de la oficina de tecnología de la información en ARPA, soñó con una <em>"Red Galáctica"</em>: un sistema mundial de computadoras interconectadas que cualquier persona pudiera consultar. Su visión, escrita en 1962, anticipó con asombrosa precisión lo que Internet llegaría a ser.</p>
+
+        <h2>El concepto de conmutación de paquetes</h2>
+        <p>La <strong>conmutación de paquetes</strong> es la base técnica que hizo posible Internet. Su funcionamiento es sencillo pero poderoso:</p>
+        <ul>
+          <li>La información (un correo, una imagen, un archivo) se divide en pequeños fragmentos llamados <strong>paquetes</strong>.</li>
+          <li>Cada paquete contiene la dirección de destino y un número de orden.</li>
+          <li>Los paquetes viajan de forma independiente, eligiendo la mejor ruta disponible en cada momento.</li>
+          <li>Al llegar, se reensamblan en el orden correcto formando de nuevo el mensaje original.</li>
+        </ul>
+        <p>Esto contrasta con la conmutación de circuitos del sistema telefónico tradicional, donde se reservaba una línea completa para una sola comunicación.</p>
+
+        <h2>Importancia de estos avances</h2>
+        <p>Los aportes de esta primera etapa fueron decisivos porque establecieron tres principios que aún rigen Internet:</p>
+        <ol>
+          <li><strong>Descentralización:</strong> no existe un único punto central que pueda hacer caer toda la red.</li>
+          <li><strong>Redundancia:</strong> si una ruta falla, los paquetes encuentran otra.</li>
+          <li><strong>Interoperabilidad:</strong> redes y máquinas distintas pueden hablar el mismo lenguaje.</li>
+        </ol>
+        <p>Sin estas decisiones de diseño, tomadas hace más de medio siglo, hoy no podríamos navegar, ver videos en streaming ni utilizar servicios en la nube con la fiabilidad que damos por descontada.</p>
+
+        <div class="dato-curioso">
+          <h4>💡 Sabías que…</h4>
+          <p>Aunque popularmente se cree que ARPANET se diseñó para resistir un ataque nuclear, sus creadores aclararon años después que el objetivo principal era compartir recursos costosos entre universidades. La leyenda nuclear nació porque las ideas de Paul Baran sí se enfocaban en redes militares resistentes.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion seccion-clara">
+    <div class="contenedor" style="display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap;">
+      <a href="index.html" class="btn btn-azul">← Inicio</a>
+      <a href="arpanet.html" class="btn btn-azul">ARPANET →</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="color:white; margin-bottom:1rem;">
+          <span class="logo-icono">🌐</span> Internet
+        </div>
+        <p>El internet es muy importante a nivel mundial debido a sus magnificas funciones que otorgar</p>
+      </div>
+      <div>
+        <h4>Explorar</h4>
+        <ul>
+          <li><a href="origen.html">Origen</a></li>
+          <li><a href="arpanet.html">ARPANET</a></li>
+          <li><a href="tcpip.html">TCP/IP</a></li>
+          <li><a href="web.html">World Wide Web</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Más temas</h4>
+        <ul>
+          <li><a href="expansion.html">Expansión global</a></li>
+          <li><a href="actualidad.html">Internet hoy</a></li>
+          <li><a href="index.html#timeline">Línea del tiempo</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
